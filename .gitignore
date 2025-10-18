@@ -1,0 +1,15 @@
+# Structurizr Lite WAR
+structurizr-lite.war
+
+# Archivos generados por Structurizr DSL
+workspace/**/*.json
+workspace.json
+
+# Carpetas ocultas de Structurizr por ejercicio
+workspace/**/.structurizr/
+
+# Archivos temporales o de sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
